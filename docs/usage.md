@@ -28,7 +28,7 @@ configuration, every available tool, and troubleshooting.
 ## Installation
 
 ```bash
-git clone https://github.com/<you>/fortigate-mcp.git
+git clone https://github.com/irfanharis/fortigate-mcp.git
 cd fortigate-mcp
 
 python -m venv .venv

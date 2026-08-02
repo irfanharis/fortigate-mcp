@@ -47,7 +47,7 @@ automatically from API responses; per-version differences live in one place
 
 ```bash
 # 1. Install (Python 3.10+)
-git clone https://github.com/<you>/fortigate-mcp.git
+git clone https://github.com/irfanharis/fortigate-mcp.git
 cd fortigate-mcp
 python -m venv .venv
 .venv/Scripts/activate          # Windows  (Linux/macOS: source .venv/bin/activate)
