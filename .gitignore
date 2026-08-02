@@ -1,0 +1,11 @@
+# Contains API tokens — never commit
+config.yaml
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env

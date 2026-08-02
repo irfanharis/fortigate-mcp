@@ -1,0 +1,25 @@
+# Copy this file to config.yaml (or ~/.fortigate-mcp/config.yaml) and fill it in.
+# config.yaml must NEVER be committed — it contains API tokens.
+#
+# The config file is looked up in this order:
+#   1. env var FORTIGATE_MCP_CONFIG
+#   2. ./config.yaml
+#   3. ~/.fortigate-mcp/config.yaml
+
+# When true, all write tools (phase 2) are rejected. Phase 1 is read-only anyway.
+read_only: true
+
+devices:
+  lab:
+    host: 192.168.1.99
+    port: 443
+    token: "PASTE_API_TOKEN_HERE"
+    verify_ssl: false      # most internal FortiGates use a self-signed cert
+    vdom: null             # default vdom; null = use the api-user's vdom
+
+  # office:
+  #   host: 10.0.0.1
+  #   port: 4443
+  #   token: "..."
+  #   verify_ssl: true
+  #   vdom: root
